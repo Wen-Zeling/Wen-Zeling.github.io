@@ -9,8 +9,10 @@
   --color-border: #d9d6ce;
   --color-soft: #ece8de;
 
-  --font-main: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  --font-serif: Georgia, "Times New Roman", serif;
+  --font-main: "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, "STKaiti", "华文楷体", "KaiTi", "楷体", "Kaiti SC", sans-serif;
+  --font-serif: Georgia, "Times New Roman", "STKaiti", "华文楷体", "KaiTi", "楷体", "Kaiti SC", serif;
+  --color-award: #a77a34;
+  --color-award-dark: #8a6226;
 
   --max-width: 1040px;
   --space-section: 4rem;
@@ -29,6 +31,10 @@ html {
 }
 
 body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  min-height: 100dvh;
   margin: 0;
   background:
     linear-gradient(180deg, rgba(255, 255, 255, 0.48), rgba(255, 255, 255, 0) 18rem),
@@ -37,7 +43,8 @@ body {
   font-family: var(--font-main);
   font-size: 16px;
   line-height: 1.7;
-  overflow-x: hidden;
+  overflow-x: clip;
+  text-spacing-trim: trim-start;
 }
 
 img {
@@ -71,6 +78,8 @@ h1,
 h2 {
   font-family: var(--font-serif);
   font-weight: 600;
+  font-synthesis-weight: none;
+  letter-spacing: 0.01em;
 }
 
 ul {
@@ -85,6 +94,7 @@ ul {
 }
 
 .page-main {
+  flex: 1 0 auto;
   padding: 3.5rem 0 4.5rem;
 }
 
@@ -196,8 +206,7 @@ ul {
   min-width: 0;
 }
 
-.home-layout .info-panel,
-.home-layout .contact-list {
+.home-layout .info-panel {
   grid-column: 1 / -1;
 }
 
@@ -345,6 +354,8 @@ ul {
 .profile-card {
   grid-column: 1;
   grid-row: 1;
+  align-self: stretch;
+  display: flex;
   width: 100%;
   max-width: none;
   overflow: hidden;
@@ -355,10 +366,12 @@ ul {
 }
 
 .profile-card img {
+  flex: 1 1 auto;
   width: 100%;
-  aspect-ratio: 1 / 1;
+  height: 100%;
+  min-height: 100%;
   object-fit: cover;
-  object-position: center;
+  object-position: center 18%;
 }
 
 .info-panel {
@@ -392,9 +405,9 @@ ul {
 .contact-list {
   display: flex;
   flex-wrap: wrap;
-  justify-content: center;
-  gap: 0.6rem;
-  margin-top: 0.2rem;
+  justify-content: flex-start;
+  gap: 0.55rem;
+  margin-top: 0.35rem;
 }
 
 /* 6. Reusable components */
@@ -419,18 +432,15 @@ ul {
   color: var(--color-accent-dark);
 }
 
-.bilibili-mark {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-width: 2.2rem;
-  height: 1.18rem;
-  border: 1.5px solid #00a1d6;
-  border-radius: 4px;
+.button-link svg,
+.footer-links svg {
+  flex: 0 0 auto;
+  width: 1rem;
+  height: 1rem;
+}
+
+.icon-bili {
   color: #00a1d6;
-  font-size: 0.62rem;
-  font-weight: 800;
-  line-height: 1;
 }
 
 .item-list {
@@ -485,6 +495,28 @@ ul {
 
 .featured-card:hover h3 {
   color: var(--color-accent);
+}
+
+.note-card {
+  background: var(--color-surface);
+  padding: 1.2rem 1.3rem;
+  box-shadow: 0 6px 20px rgba(40, 39, 35, 0.05);
+}
+
+.card-read-more {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  margin-top: 0.7rem;
+  color: var(--color-accent);
+  font-size: 0.9rem;
+  font-weight: 700;
+  transition: transform 180ms ease, color 180ms ease;
+}
+
+.note-card:hover .card-read-more {
+  color: var(--color-accent-dark);
+  transform: translateX(3px);
 }
 
 .project-card {
@@ -631,25 +663,6 @@ ul {
   white-space: nowrap;
 }
 
-.tag-row {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.45rem;
-  margin-top: 0.85rem;
-}
-
-.tag {
-  display: inline-flex;
-  align-items: center;
-  min-height: 1.85rem;
-  border: 1px solid var(--color-border);
-  border-radius: 999px;
-  background: var(--color-bg);
-  color: var(--color-muted);
-  padding: 0.18rem 0.62rem;
-  font-size: 0.84rem;
-}
-
 .paper-list {
   display: grid;
   gap: 1rem;
@@ -675,6 +688,10 @@ ul {
 .paper-item.has-teaser {
   grid-template-columns: 2.1rem 220px minmax(0, 1fr);
   gap: 1.1rem;
+}
+
+.paper-item.has-teaser.no-index {
+  grid-template-columns: 220px minmax(0, 1fr);
 }
 
 .paper-item:hover {
@@ -821,6 +838,11 @@ ul {
 
 .journal-badge.is-review {
   background: #5b6b7c;
+}
+
+.journal-badge.is-award {
+  background: linear-gradient(135deg, #b88b42, var(--color-award-dark));
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.25) inset;
 }
 
 .index-badge {
@@ -1210,6 +1232,46 @@ ul {
   gap: 0.8rem;
 }
 
+.footer-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.3rem 1rem;
+}
+
+.footer-updated {
+  font-size: 0.86rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.footer-links {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.footer-links a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.1rem;
+  height: 2.1rem;
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  background: var(--color-surface);
+  color: var(--color-muted);
+  transition:
+    border-color 150ms ease,
+    color 150ms ease,
+    transform 150ms ease;
+}
+
+.footer-links a:hover {
+  border-color: rgba(39, 95, 143, 0.5);
+  color: var(--color-accent);
+  transform: translateY(-1px);
+}
+
 /* 8. Responsive rules */
 @media (max-width: 760px) {
   :root {
@@ -1245,14 +1307,19 @@ ul {
 
   .profile-card,
   .intro-copy,
-  .home-layout .info-panel,
-  .home-layout .contact-list {
+  .home-layout .info-panel {
     grid-column: 1;
     grid-row: auto;
   }
 
   .profile-card {
     max-width: 360px;
+    align-self: start;
+  }
+
+  .profile-card img {
+    height: auto;
+    aspect-ratio: 1 / 1;
   }
 
   .intro-copy {
@@ -1292,7 +1359,8 @@ ul {
   }
 
   .paper-item,
-  .paper-item.has-teaser {
+  .paper-item.has-teaser,
+  .paper-item.has-teaser.no-index {
     grid-template-columns: 1fr;
     gap: 0.75rem;
   }

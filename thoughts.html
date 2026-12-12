@@ -13,7 +13,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <title>文泽凌 Wen Zeling | 学习思考</title>
     <link rel="icon" type="image/svg+xml" href="assets/images/site/favicon.svg">
-    <link rel="stylesheet" href="assets/css/styles.css?v=20261212">
+    <link rel="stylesheet" href="assets/css/styles.css?v=20261212-4">
   </head>
   <body>
     <header class="site-header">
@@ -40,20 +40,25 @@
 
         <section class="section" aria-labelledby="notes">
           <div class="section-heading">
-            <h2 id="notes">Blog Notes</h2>
+            <h2 id="notes">文章与笔记</h2>
+            <span class="section-note">持续更新</span>
           </div>
           <div class="item-list">
-
-            <a class="item item-link" href="blogs/franka-gello-note.html">
-              <h3>Franka Panda 与 GELLO 遥操作记录</h3>
-              <p class="meta">Note · 2026-06-17</p>
-              <p>
-                本文记录 Franka Panda 真机控制与 GELLO 遥操作过程，目的是为实验保留一份可复现的操作笔记。
-              </p>
-              <div class="tag-row">
-                <span class="tag">Method</span>
-                <span class="tag">Record</span>
+            <a class="item item-link featured-card note-card" href="blogs/franka-gello-note.html">
+              <h3 class="title-line">
+                <span class="title-main">Franka Panda 与 GELLO 遥操作配置记录</span>
+                <span class="title-date">2026.06.17</span>
+              </h3>
+              <div class="project-meta">
+                <span class="journal-badge">实验记录</span>
+                <span class="index-badge">Franka Panda</span>
+                <span class="index-badge">GELLO</span>
+                <span class="index-badge">遥操作</span>
               </div>
+              <p class="project-desc">
+                记录 Franka Panda 真机控制环境、libfranka / pybind11 接口封装以及 GELLO 遥操作硬件与 MuJoCo 仿真的配置调试过程，留存一份可复现的操作笔记。
+              </p>
+              <span class="card-read-more">阅读全文 →</span>
             </a>
           </div>
         </section>
@@ -62,8 +67,21 @@
 
     <footer class="site-footer">
       <div class="container footer-inner">
-        <span>© 2026 文泽凌 Wen Zeling</span>
-        <span><a href="index.html">返回主页</a></span>
+        <div class="footer-meta">
+          <span>© 2026 文泽凌 Wen Zeling</span>
+          <span class="footer-updated">最后更新：2026.12</span>
+        </div>
+        <nav class="footer-links" aria-label="联系与社交链接">
+          <a href="mailto:coollingwen@gmail.com" aria-label="发送邮件" title="Email">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+          </a>
+          <a href="https://github.com/Wen-Zeling" target="_blank" rel="noopener noreferrer" aria-label="GitHub 主页" title="GitHub">
+            <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+          </a>
+          <a href="https://space.bilibili.com/493861388" target="_blank" rel="noopener noreferrer" aria-label="哔哩哔哩主页" title="哔哩哔哩">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="14" rx="3"/><path d="m8 3 2.5 3M16 3l-2.5 3M9 12v2M15 12v2"/></svg>
+          </a>
+        </nav>
       </div>
     </footer>
   </body>

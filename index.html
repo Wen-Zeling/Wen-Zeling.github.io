@@ -4,7 +4,15 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="文泽凌 Wen Zeling 的个人学术主页，包含研究方向、科研发表、项目经历与学习思考。">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="文泽凌 Wen Zeling">
+    <meta property="og:title" content="文泽凌 Wen Zeling | 关于我">
+    <meta property="og:description" content="文泽凌 Wen Zeling 的个人学术主页，包含研究方向、科研发表、项目经历与学习思考。">
+    <meta property="og:url" content="https://wen-zeling.github.io/">
+    <meta property="og:image" content="https://wen-zeling.github.io/assets/images/site/og-cover.jpg">
+    <meta name="twitter:card" content="summary_large_image">
     <title>文泽凌 Wen Zeling | 关于我</title>
+    <link rel="icon" type="image/svg+xml" href="assets/images/site/favicon.svg">
     <link rel="stylesheet" href="assets/css/styles.css">
   </head>
   <body>
@@ -16,6 +24,7 @@
           <a href="publications.html">发表</a>
           <a href="projects.html">项目</a>
           <a href="thoughts.html">学习思考</a>
+          <a href="life.html">生活</a>
         </nav>
       </div>
     </header>
@@ -24,13 +33,13 @@
       <div class="container">
         <section class="home-layout" aria-labelledby="intro-title">
           <aside class="profile-card" aria-label="个人简介卡片">
-            <img src="assets/images/site/profile.png" alt="文泽凌 Wen Zeling 的个人照片">
+            <img src="assets/images/site/profile.jpg" alt="文泽凌 Wen Zeling 的个人照片">
           </aside>
 
           <div class="intro-copy">
             <h1 id="intro-title">文泽凌<br><span>Wen Zeling</span></h1>
             <p class="hero-lead">
-              我本科毕业于武汉理工大学测控技术与仪器专业，硕士就读于四川大学航空工程专业，于四川大学机器人卫星研究所开展研究。主要关注强化学习、模仿学习与轨迹优化，以及空间机器人决策规划与控制、无人机集群自主决策与协同控制。
+              我本科毕业于武汉理工大学测控技术与仪器专业，硕士就读于四川大学航空工程专业，于四川大学机器人卫星研究所开展研究。主要关注机器人操作（Manipulation）、轨迹优化与学习式规划控制，以及空间机器人与无人机集群的自主决策与协同控制。
             </p>
           </div>
 
@@ -38,24 +47,70 @@
             <div class="section-heading compact-heading">
               <h2 id="experience-title">个人经历</h2>
             </div>
-            <ul class="hero-timeline" aria-label="个人经历">
-              <li>
-                <span>待定</span>
-                <strong>未来可期</strong>
-              </li>
-              <li>
-                <span>四川大学 · 空天科学与工程学院 · 航空工程 · 硕士 · 四川成都</span>
-                <strong>2024 - 2027</strong>
-              </li>
-              <li>
-                <span>武汉理工大学 · 机电工程学院 · 测控技术与仪器 · 学士 · 湖北武汉</span>
-                <strong>2020 - 2024</strong>
-              </li>
-              <li>
-                <span>湖北省荆州中学 · 湖北荆州</span>
-                <strong>2017 - 2020</strong>
-              </li>
-            </ul>
+
+            <div class="experience-groups">
+              <div class="experience-group">
+                <h3 class="experience-group-title">实习 / 工作经历</h3>
+                <ul class="hero-timeline" aria-label="实习与工作经历">
+                  <li class="is-highlight">
+                    <div class="timeline-main">
+                      <div class="timeline-title">
+                        <span>KNOWIN</span>
+                        <span class="timeline-badge">实习</span>
+                      </div>
+                      <div class="timeline-sub">机器人操作算法 · 广东深圳</div>
+                    </div>
+                    <strong class="timeline-date">2026.12 - 至今</strong>
+                  </li>
+                  <li>
+                    <div class="timeline-main">
+                      <div class="timeline-title">
+                        <span>RoboScience</span>
+                        <span class="timeline-badge">实习</span>
+                      </div>
+                      <div class="timeline-sub">机器人操作算法 · 广东深圳</div>
+                    </div>
+                    <strong class="timeline-date">2026.09 - 2026.12</strong>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="experience-group">
+                <h3 class="experience-group-title">教育背景</h3>
+                <ul class="hero-timeline" aria-label="教育背景">
+                  <li class="is-highlight">
+                    <div class="timeline-main">
+                      <div class="timeline-title">
+                        <span>四川大学</span>
+                        <span class="timeline-badge">硕士</span>
+                      </div>
+                      <div class="timeline-sub">空天科学与工程学院 · 航空工程 · 四川成都</div>
+                    </div>
+                    <strong class="timeline-date">2024.09 - 2027.06</strong>
+                  </li>
+                  <li>
+                    <div class="timeline-main">
+                      <div class="timeline-title">
+                        <span>武汉理工大学</span>
+                        <span class="timeline-badge">学士</span>
+                      </div>
+                      <div class="timeline-sub">机电工程学院 · 测控技术与仪器 · 湖北武汉</div>
+                    </div>
+                    <strong class="timeline-date">2020.09 - 2024.06</strong>
+                  </li>
+                  <li>
+                    <div class="timeline-main">
+                      <div class="timeline-title">
+                        <span>湖北省荆州中学</span>
+                        <span class="timeline-badge">高中</span>
+                      </div>
+                      <div class="timeline-sub">理科（物化生） · 努力读书 · 湖北荆州</div>
+                    </div>
+                    <strong class="timeline-date">2017.09 - 2020.06</strong>
+                  </li>
+                </ul>
+              </div>
+            </div>
           </section>
 
           <section class="info-panel" aria-labelledby="interests-title">
@@ -63,17 +118,17 @@
               <h2 id="interests-title">研究兴趣</h2>
             </div>
             <p>
-              <strong>强化学习与模仿学习：</strong>面向机器人，利用先验示教、在线推断和策略泛化提升复杂系统的实时决策能力。
+              <strong>核心方法：</strong>运动规划、轨迹优化、强化学习、模仿学习与学习式规划（Learning-Based Planning）。
             </p>
             <p>
-              <strong>轨迹优化与协同控制：</strong>研究飞行器集群等系统中的轨迹规划、约束优化、避障避碰与多智能体协同问题。
+              <strong>关注方向：</strong>机器人操作（Manipulation）、空间机械臂规划与控制、无人集群协同决策与控制。
             </p>
           </section>
 
           <div class="contact-list" aria-label="联系方式">
             <a class="button-link" href="mailto:coollingwen@gmail.com">Email: coollingwen@gmail.com</a>
-            <a class="button-link" href="https://github.com/Wen-Zeling" target="_blank" rel="noreferrer">GitHub</a>
-            <a class="button-link button-link-bilibili" href="https://space.bilibili.com/493861388?spm_id_from=333.1007.0.0" target="_blank" rel="noreferrer" aria-label="哔哩哔哩主页">
+            <a class="button-link" href="https://github.com/Wen-Zeling" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a class="button-link" href="https://space.bilibili.com/493861388" target="_blank" rel="noopener noreferrer" aria-label="哔哩哔哩主页">
               <span class="bilibili-mark" aria-hidden="true">bilibili</span>
               <span>哔哩哔哩</span>
             </a>
@@ -86,27 +141,35 @@
             <a href="projects.html">查看项目细节</a>
           </div>
           <div class="item-list">
-            <a class="item item-link" href="https://www.bilibili.com/video/BV1cZVu6aExs/?spm_id_from=333.1387.homepage.video_card.click&vd_source=9805319fbcc667bd39b66994068b0d17" target="_blank" rel="noreferrer">
+            <a class="item item-link featured-card" href="https://www.bilibili.com/video/BV1cZVu6aExs/" target="_blank" rel="noopener noreferrer">
               <h3 class="title-line">
-                <span class="title-main">第十九届“挑战杯”全国大学生课外学术科技作品竞赛2025年度中国青年科技创新“揭榜挂帅”擂台赛 · <span class="title-meta">全国特等奖 · 第一负责人</span></span>
+                <span class="title-main">第十九届“挑战杯”全国大学生课外学术科技作品竞赛 2025 年度“揭榜挂帅”擂台赛</span>
                 <span class="title-date">2025.07 - 2025.10</span>
               </h3>
-              <p>
+              <div class="project-meta">
+                <span class="journal-badge">全国特等奖</span>
+                <span class="index-badge">第一负责人</span>
+              </div>
+              <p class="project-desc">
                 负责协同优化框架、任务分配与控制方案设计，支撑电量约束下的在线搜索路径解算与区域封控。
               </p>
             </a>
-            <a class="item item-link" href="https://www.bilibili.com/video/BV1ep421R7LV/?spm_id_from=333.1387.homepage.video_card.click&amp;vd_source=9805319fbcc667bd39b66994068b0d17" target="_blank" rel="noreferrer">
+            <a class="item item-link featured-card" href="https://www.bilibili.com/video/BV1ep421R7LV/" target="_blank" rel="noopener noreferrer">
               <h3 class="title-line">
-                <span class="title-main">第十八届全国大学生智能汽车竞赛——完全模型组 · <span class="title-meta">全国一等奖 · 第二负责人</span></span>
+                <span class="title-main">第十八届全国大学生智能汽车竞赛——完全模型组</span>
                 <span class="title-date">2022.12 - 2023.08</span>
               </h3>
-              <p>
+              <div class="project-meta">
+                <span class="journal-badge">全国一等奖</span>
+                <span class="index-badge">第二负责人</span>
+              </div>
+              <p class="project-desc">
                 参与视觉感知、实时行车策略、通信协议与底层闭环控制开发，完成“感知-决策-执行”系统集成。
               </p>
             </a>
-            <a class="item item-link" href="projects.html#honors">
+            <a class="item item-link" href="projects.html">
               <h3>竞赛与荣誉等</h3>
-              <p>
+              <p class="project-desc">
                 具体见项目栏目...
               </p>
             </a>
@@ -129,6 +192,10 @@
             <a class="item item-link" href="thoughts.html">
               <h3>学习思考</h3>
               <p>阅读笔记、学习路线、研究随想和阶段性复盘。</p>
+            </a>
+            <a class="item item-link" href="life.html">
+              <h3>生活</h3>
+              <p>旅途风景、团建时光与科研之外的日常记录。</p>
             </a>
           </div>
         </section>

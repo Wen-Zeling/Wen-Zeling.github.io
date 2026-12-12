@@ -4,8 +4,17 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="记录 Franka Panda 真机运行、libfranka/pybind11 控制接口以及 GELLO 遥操作软件配置过程。">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="文泽凌 Wen Zeling">
+    <meta property="og:title" content="Franka Panda 与 GELLO 遥操作软件记录 | 文泽凌 Wen Zeling">
+    <meta property="og:description" content="记录 Franka Panda 真机运行、libfranka/pybind11 控制接口以及 GELLO 遥操作软件配置过程。">
+    <meta property="og:url" content="https://wen-zeling.github.io/blogs/franka-gello-note.html">
+    <meta property="og:image" content="https://wen-zeling.github.io/assets/images/site/og-cover.jpg">
+    <meta name="twitter:card" content="summary_large_image">
     <title>Franka Panda 与 GELLO 遥操作软件记录 | 文泽凌 Wen Zeling</title>
+    <link rel="icon" type="image/svg+xml" href="../assets/images/site/favicon.svg">
     <link rel="stylesheet" href="../assets/css/styles.css">
+    <link rel="stylesheet" href="../assets/css/post.css">
   </head>
   <body>
     <header class="site-header">
@@ -16,6 +25,7 @@
           <a href="../publications.html">发表</a>
           <a href="../projects.html">项目</a>
           <a href="../thoughts.html" aria-current="page">学习思考</a>
+          <a href="../life.html">生活</a>
         </nav>
       </div>
     </header>
@@ -465,11 +475,6 @@ gripper close (degrees)       158.478515625</code></pre>
     else:
         self._joint_cmd = joint_state.copy()</code></pre>
           </div>
-
-
-
-
-
         </article>
       </div>
     </main>
@@ -480,17 +485,6 @@ gripper close (degrees)       158.478515625</code></pre>
         <span><a href="../thoughts.html">返回学习思考</a></span>
       </div>
     </footer>
-    <script>
-      const tocToggle = document.querySelector(".post-toc-toggle");
-      const toc = document.querySelector(".post-toc");
-
-      if (tocToggle && toc) {
-        tocToggle.addEventListener("click", () => {
-          const isCollapsed = toc.classList.toggle("is-collapsed");
-          tocToggle.setAttribute("aria-expanded", String(!isCollapsed));
-          tocToggle.textContent = isCollapsed ? "展开" : "收起";
-        });
-      }
-    </script>
+    <script src="../assets/js/post.js" defer></script>
   </body>
 </html>

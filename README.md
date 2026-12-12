@@ -1,15 +1,19 @@
 # WenZeling
 
-Personal academic homepage built with plain HTML and CSS for GitHub Pages.
+Personal academic homepage built with plain HTML, CSS, and lightweight vanilla JS for GitHub Pages.
 
-## Pages
+## Structure
 
 - `index.html` - home / about
-- `publications.html` - publications
-- `projects.html` - projects
+- `publications.html` - publications, under-review works, and patents
+- `projects.html` - competitions and honors
 - `thoughts.html` - learning notes and reflections
-- `blogs/` - standalone blog note pages
-- `assets/papers/` - paper PDF files
+- `life.html` - travel and life photo gallery
+- `blogs/` - standalone blog note pages and templates
+- `assets/css/` - shared site styles (`styles.css`) and blog-only styles (`post.css`)
+- `assets/js/` - page-scoped scripts (`publications.js`, `life.js`, `post.js`)
+- `assets/images/` - site, paper teasers, life photos, and blog figures
+- `assets/papers/`, `assets/patent/`, `assets/certificates/` - downloadable attachments
 
 ## Local Preview
 

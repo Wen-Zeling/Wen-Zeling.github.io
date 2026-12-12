@@ -24,7 +24,7 @@
 
 .post-body h2,
 .post-body h3 {
-  scroll-margin-top: 1.5rem;
+  scroll-margin-top: 6rem;
 }
 
 .post-body h2 {
@@ -93,7 +93,7 @@
 
 .post-toc {
   position: sticky;
-  top: 1.5rem;
+  top: 6rem;
   color: #72819a;
   font-size: 0.92rem;
 }
@@ -319,4 +319,42 @@
   color: #0f172a;
   padding: 0.12rem 0.35rem;
   font-size: 0.9em;
+}
+
+@media (max-width: 760px) {
+  .post-shell {
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+  }
+
+  .post-toc {
+    position: static;
+  }
+
+  .post-toc-list {
+    margin-top: 1rem;
+  }
+
+  .post-toc-list a {
+    white-space: normal;
+  }
+
+  .post-toc-list .is-subitem {
+    padding-left: 1rem;
+  }
+
+  .note-table {
+    table-layout: auto;
+    font-size: 0.9rem;
+  }
+
+  .note-table th:first-child,
+  .note-table td:first-child {
+    width: 7rem;
+  }
+
+  .note-table code {
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
 }
